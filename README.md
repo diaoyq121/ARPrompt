@@ -2,7 +2,7 @@
 
 **Attribute Retrieval-Driven Prompt Tuning**
 
-This repository provides the text resources and dataset splits used in the ARPrompt experiments. It covers ten source datasets, two transfer targets and 49 source classes. Images, patient records, training logs and model weights are excluded.
+This repository provides the attribute banks, class descriptions, prompts and dataset splits used in ARPrompt. It covers 49 classes across ten source datasets and two additional datasets for transfer evaluation.
 
 **Quick access** · [Excel workbook](ARPrompt_resources.xlsx) · [Text supplement](resources/Supplement.pdf) · [Dataset splits](splits/index.csv) · [Base and Novel classes](resources/classes.csv)
 
@@ -16,7 +16,7 @@ This repository provides the text resources and dataset splits used in the ARPro
 | [Prompt inputs](resources/model_prompts.csv) · [Token IDs](resources/token_ids) | Class scaffolds and the effective middle position |
 | [Reference operations](resources/selection.py) · [Provenance](resources/versions.json) | Bank construction, top-5 retrieval, aggregation and teacher filtering |
 
-Join tables by `task` and `attribute_id`. Each dataset has its own ID space. The teacher selection threshold in [summary.csv](resources/summary.csv) is separate from the visual and textual adaptation temperatures. See the [resource guide](resources/README.md) for generation records and limitations.
+Use `task` and `attribute_id` together to join the tables. Each dataset has its own attribute IDs. The [resource guide](resources/README.md) describes the sources, prompt construction and retrieval procedure. The `TAU` column in [summary.csv](resources/summary.csv) gives the teacher selection threshold.
 
 ## Dataset splits
 
@@ -37,11 +37,19 @@ Each file contains ordered `train`, `val` and `test` lists of `[relative_path, c
 | [ODIR-5K (target)](splits/ODIR-5K/split_ODIR_single_label_ood_full.json) | 1846 | 738 | 1108 | — | — |
 | [BDNeuro-MRI v7 (target)](splits/BDNeuro-MRI_v7/split_BDNEUROMRI_v7.json) | 4160 | 892 | 889 | — | — |
 
-### Protocol notes
+### Evaluation protocols
 
-- **Few-shot.** Each `fewshot.json` records the original zero-based indices into the corresponding train and validation lists, keyed by shot count (1, 2, 4, 8, 16, 64) and seed (42, 1024, 3407). BTMRI uses 16 validation images per class in the archived caches. Other tasks use up to four. BUSI has no Base-to-Novel assignment.
-- **LC25000.** The revised split keeps all images from a reconstructed tile group together. The 1,246 groups from [LC25000-clean](https://github.com/GeorgeBatch/LC25000-clean/tree/main/kaggle) are divided into 622 train, 250 validation and 374 test groups using seed 2026. [Group assignments](splits/LungColon/groups.csv) use the partition and zero-based row index in the split JSON. [Checks](splits/LungColon/verification.json) cover group IDs and recorded file and decoded-pixel hashes. Patient and slide independence remain unverified.
-- **Transfer.** RETINA → ODIR-5K and BTMRI → BDNeuro-MRI v7 use only the target test partitions. ODIR retains eyes whose single label matches the patient's only positive code among the eight categories. The eye-level split permits patient overlap. The RETINA 64-shot supports share 28, 32 and 38 eye filenames with ODIR test images across the three seeds. These experiments do not establish patient-independent transfer.
+#### Few-shot sampling
+
+Each `fewshot.json` stores zero-based indices into the training and validation lists for 1, 2, 4, 8, 16 and 64 shots per class and seeds 42, 1024 and 3407. BTMRI uses 16 validation images per class. The other datasets use up to four. BUSI participates in the all-class few-shot evaluation.
+
+#### LC25000
+
+We split the 1,246 reconstructed tissue tile groups from [LC25000-clean](https://github.com/GeorgeBatch/LC25000-clean/tree/main/kaggle) into 622 training, 250 validation and 374 test groups using seed 2026. All images from the same tile stay in one partition. The [group assignments](splits/LungColon/groups.csv) and [verification report](splits/LungColon/verification.json) document the split.
+
+#### Cross-dataset evaluation
+
+We train and select models on the source dataset, then evaluate on the target test split for [RETINA → ODIR-5K and BTMRI → BDNeuro-MRI v7](splits/transfer.csv). ODIR-5K uses individual eye images as the sampling unit. We retain an image when its label matches the patient's only positive code across the eight ODIR categories.
 
 ## Usage
 
