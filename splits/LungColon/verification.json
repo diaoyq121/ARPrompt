@@ -1,0 +1,98 @@
+{
+  "split_seed": 2026,
+  "split_sha256": "8b330a39b577b91ee9f93f03ada65c7437461c01092830e2f5e62b6a2723523b",
+  "counts_by_class": {
+    "colon adenocarcinoma": {
+      "train": {
+        "groups": 124,
+        "images": 2500
+      },
+      "val": {
+        "groups": 50,
+        "images": 1000
+      },
+      "test": {
+        "groups": 75,
+        "images": 1500
+      }
+    },
+    "colon benign tissue": {
+      "train": {
+        "groups": 129,
+        "images": 2500
+      },
+      "val": {
+        "groups": 51,
+        "images": 1000
+      },
+      "test": {
+        "groups": 77,
+        "images": 1500
+      }
+    },
+    "lung adenocarcinoma": {
+      "train": {
+        "groups": 121,
+        "images": 2500
+      },
+      "val": {
+        "groups": 49,
+        "images": 1000
+      },
+      "test": {
+        "groups": 73,
+        "images": 1500
+      }
+    },
+    "lung benign tissue": {
+      "train": {
+        "groups": 124,
+        "images": 2500
+      },
+      "val": {
+        "groups": 50,
+        "images": 1000
+      },
+      "test": {
+        "groups": 75,
+        "images": 1500
+      }
+    },
+    "lung squamous cell carcinoma": {
+      "train": {
+        "groups": 124,
+        "images": 2500
+      },
+      "val": {
+        "groups": 50,
+        "images": 1000
+      },
+      "test": {
+        "groups": 74,
+        "images": 1500
+      }
+    }
+  },
+  "cross_split_overlap": {
+    "path": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "group_id": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "file_sha256": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    },
+    "rgb_sha256": {
+      "train-val": 0,
+      "train-test": 0,
+      "val-test": 0
+    }
+  }
+}

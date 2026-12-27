@@ -1,0 +1,9 @@
+source_task,target_task,class_id,source_class,target_label,train,val,test
+retina,odir,0,diabetic retinopathy,D,586,234,351
+retina,odir,1,glaucoma,G,98,39,58
+retina,odir,2,cataract,C,112,45,68
+retina,odir,3,normal retina,N,1050,420,631
+btmri,bdneuro,0,glioma tumor,glioma,1534,329,328
+btmri,bdneuro,1,meningioma tumor,meningioma,1035,222,221
+btmri,bdneuro,2,pituitary tumor,pituitary,1040,223,222
+btmri,bdneuro,3,normal brain,no_tumor,551,118,118

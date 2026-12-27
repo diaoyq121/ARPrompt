@@ -1,0 +1,58 @@
+task,class_id,class_name,train,val,test
+btmri,0,glioma tumor,660,264,397
+btmri,1,meningioma tumor,669,267,403
+btmri,2,pituitary tumor,728,291,438
+btmri,3,normal brain,797,319,479
+busi,0,benign tumor,218,87,132
+busi,1,malignant tumor,105,42,63
+busi,2,normal scan,66,26,41
+chmnist,0,adipose tissue,312,125,188
+chmnist,1,complex stroma,312,125,188
+chmnist,2,debris,312,125,188
+chmnist,3,empty background,312,125,188
+chmnist,4,immune cells,312,125,188
+chmnist,5,normal mucosal glands,312,125,188
+chmnist,6,simple stroma,312,125,188
+chmnist,7,tumour epithelium,312,125,188
+covid,0,covid lungs,1808,723,1085
+covid,1,lung opacity lungs,3006,1202,1804
+covid,2,viral pneumonia lungs,672,269,404
+covid,3,normal lungs,5096,2038,3058
+ctkidney,0,cyst kidney,1854,741,1114
+ctkidney,1,kidney stone,688,275,414
+ctkidney,2,kidney tumor,1141,456,686
+ctkidney,3,normal kidney,2538,1015,1524
+kneexray,0,healthy knee,2286,328,639
+kneexray,1,doubtful osteoarthritis,1046,153,296
+kneexray,2,minimal osteoarthritis,1516,212,447
+kneexray,3,moderate osteoarthritis,757,106,223
+kneexray,4,severe osteoarthritis,173,27,51
+kvasir,0,dyed lifted polyps,250,100,150
+kvasir,1,dyed resection margins,250,100,150
+kvasir,2,esophagitis,250,100,150
+kvasir,3,normal cecum,250,100,150
+kvasir,4,normal pylorus,250,100,150
+kvasir,5,normal z line,250,100,150
+kvasir,6,polyps,250,100,150
+kvasir,7,ulcerative colitis,250,100,150
+lungcolon,0,colon adenocarcinoma,2500,1000,1500
+lungcolon,1,colon benign tissue,2500,1000,1500
+lungcolon,2,lung adenocarcinoma,2500,1000,1500
+lungcolon,3,lung benign tissue,2500,1000,1500
+lungcolon,4,lung squamous cell carcinoma,2500,1000,1500
+octmnist,0,choroidal neovascularization,33483,3721,250
+octmnist,1,diabetic macular edema,10213,1135,250
+octmnist,2,drusen,7754,862,250
+octmnist,3,normal OCT scan,46026,5114,250
+retina,0,diabetic retinopathy,549,219,330
+retina,1,glaucoma,503,201,303
+retina,2,cataract,519,207,312
+retina,3,normal retina,537,214,323
+odir,0,diabetic retinopathy,586,234,351
+odir,1,glaucoma,98,39,58
+odir,2,cataract,112,45,68
+odir,3,normal retina,1050,420,631
+bdneuro,0,glioma tumor,1534,329,328
+bdneuro,1,meningioma tumor,1035,222,221
+bdneuro,2,pituitary tumor,1040,223,222
+bdneuro,3,normal brain,551,118,118

@@ -1,0 +1,13 @@
+task,dataset,role,classes,train,val,test,split_file,image_root,sha256
+btmri,BTMRI,source,4,2854,1141,1717,BTMRI/split_BTMRI.json,BTMRI,9818f18eb8e7d211f3719b6bd9d1fa31eba24df2f1c3048766b2e25a26505025
+busi,BUSI,source,3,389,155,236,BUSI/split_BUSI.json,BUSI/BUSI,3117f49854e639920f85d3ea11e34ecbe261c390410b19c29c424e631396ed4f
+chmnist,CHMNIST,source,8,2496,1000,1504,CHMNIST/split_CHMNIST.json,CHMNIST/CHMNIST,61a8616d5a759646a272ef2f84b321ae0136c2f318e194c0a0f690a0aabe2f1d
+covid,COVID_19,source,4,10582,4232,6351,COVID_19/split_COVID_19.json,COVID_19/COVID_19,9c73d1ef14da6bae08de1108720f2df2883cf678fb6a52debf6bca6ae54e24d3
+ctkidney,CTKidney,source,4,6221,2487,3738,CTKidney/split_CTKidney.json,CTKidney/CTKidney,a711bdb6d171cb5ad7231a5ddda29d640459989e72d15726d3f64db740b0b54f
+kneexray,KneeXray,source,5,5778,826,1656,KneeXray/split_KneeXray.json,KneeXray/KneeXray,e0590a075c2ccaf22a1372a1fa78845231d4b17a67901bab328f17649719bf37
+kvasir,Kvasir,source,8,2000,800,1200,Kvasir/split_Kvasir.json,Kvasir/Kvasir,e4716c2bf50cf7e3809bfae98eeda6fb1f028e28370f57a367aa80efa0dd1fc7
+lungcolon,LungColon,source,5,12500,5000,7500,LungColon/split_LungColon.json,LungColon/LungColon,8b330a39b577b91ee9f93f03ada65c7437461c01092830e2f5e62b6a2723523b
+octmnist,OCTMNIST,source,4,97476,10832,1000,OCTMNIST/split_OCTMNIST.json,OCTMNIST/OCTMNIST,95b1d35aa3f49ad2484af2023539d92ab34c618e78222cd50d37edaacd76eefb
+retina,RETINA,source,4,2108,841,1268,RETINA/split_RETINA.json,RETINA/RETINA,526b297caf66d7a69ed836565f6ac04f6a59db9e1b768d881e78836adc9a12ee
+odir,ODIR-5K,target,4,1846,738,1108,ODIR-5K/split_ODIR_single_label_ood_full.json,ODIR-5K/ODIR-5K_RETINA_single_label,f2f7e52ceb4dc40fa74393dda50317574b2c80046681d7a2921af548f3cf3284
+bdneuro,BDNeuro-MRI_v7,target,4,4160,892,889,BDNeuro-MRI_v7/split_BDNEUROMRI_v7.json,BDNeuro-MRI_v7,b19efdd71e55806561e510475640c6f7fee86a83076a76ca85941540247c4549

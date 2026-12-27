@@ -1,0 +1,50 @@
+﻿task,class_id,class_name,base_to_novel,entries,unique_in_class,shared_with_other_classes,teacher_prompts,source
+btmri,0,glioma tumor,Base,30,30,0,50,9817f3c identical
+btmri,1,meningioma tumor,Base,30,30,0,50,9817f3c identical
+btmri,2,pituitary tumor,Novel,30,30,0,50,9817f3c identical
+btmri,3,normal brain,Novel,30,30,0,50,9817f3c identical
+busi,0,benign tumor,N/A,40,39,0,50,9817f3c identical
+busi,1,malignant tumor,N/A,43,43,0,50,9817f3c identical
+busi,2,normal scan,N/A,42,42,0,50,9817f3c identical
+chmnist,0,adipose tissue,Base,50,50,0,50,9817f3c identical
+chmnist,1,complex stroma,Base,51,51,0,50,9817f3c identical
+chmnist,2,debris,Base,50,50,0,50,9817f3c identical
+chmnist,3,empty background,Base,50,50,0,50,corrected background list (20260917 archive)
+chmnist,4,immune cells,Novel,50,50,0,50,9817f3c identical
+chmnist,5,normal mucosal glands,Novel,55,55,0,50,9817f3c identical
+chmnist,6,simple stroma,Novel,51,51,0,50,9817f3c identical
+chmnist,7,tumour epithelium,Novel,53,53,0,50,9817f3c identical
+covid,0,covid lungs,Base,51,51,1,50,9817f3c identical
+covid,1,lung opacity lungs,Base,51,51,0,50,9817f3c identical
+covid,2,viral pneumonia lungs,Novel,52,52,1,50,9817f3c identical
+covid,3,normal lungs,Novel,52,52,0,50,9817f3c identical
+ctkidney,0,cyst kidney,Base,50,50,0,50,9817f3c identical
+ctkidney,1,kidney stone,Base,50,50,0,50,9817f3c identical
+ctkidney,2,kidney tumor,Novel,50,50,0,50,9817f3c identical
+ctkidney,3,normal kidney,Novel,50,50,0,50,9817f3c identical
+kneexray,0,healthy knee,Base,52,52,0,50,9817f3c identical
+kneexray,1,doubtful osteoarthritis,Base,51,51,0,50,9817f3c identical
+kneexray,2,minimal osteoarthritis,Base,62,62,0,50,9817f3c identical
+kneexray,3,moderate osteoarthritis,Novel,51,51,0,50,9817f3c identical
+kneexray,4,severe osteoarthritis,Novel,56,56,0,50,9817f3c identical
+kvasir,0,dyed lifted polyps,Base,48,48,0,50,9817f3c identical
+kvasir,1,dyed resection margins,Base,50,50,0,50,9817f3c identical
+kvasir,2,esophagitis,Base,50,50,1,50,9817f3c identical
+kvasir,3,normal cecum,Base,50,50,1,50,9817f3c identical
+kvasir,4,normal pylorus,Novel,47,47,0,50,9817f3c identical
+kvasir,5,normal z line,Novel,48,48,0,50,9817f3c identical
+kvasir,6,polyps,Novel,48,48,0,50,9817f3c identical
+kvasir,7,ulcerative colitis,Novel,47,47,0,50,9817f3c identical
+lungcolon,0,colon adenocarcinoma,Base,50,50,50,50,9817f3c identical
+lungcolon,1,colon benign tissue,Base,50,50,50,50,9817f3c identical
+lungcolon,2,lung adenocarcinoma,Base,44,44,0,50,9817f3c identical
+lungcolon,3,lung benign tissue,Novel,45,45,0,50,9817f3c identical
+lungcolon,4,lung squamous cell carcinoma,Novel,50,50,0,50,9817f3c identical
+octmnist,0,choroidal neovascularization,Base,47,47,0,50,9817f3c identical
+octmnist,1,diabetic macular edema,Base,48,48,0,50,9817f3c identical
+octmnist,2,drusen,Novel,45,45,0,50,9817f3c identical
+octmnist,3,normal OCT scan,Novel,47,47,0,50,9817f3c identical
+retina,0,diabetic retinopathy,Base,59,59,0,50,9817f3c identical
+retina,1,glaucoma,Base,47,47,0,50,9817f3c identical
+retina,2,cataract,Novel,47,47,0,50,9817f3c identical
+retina,3,normal retina,Novel,50,50,0,50,9817f3c identical

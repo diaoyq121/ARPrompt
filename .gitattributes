@@ -1,0 +1,4 @@
+resources/** -text
+splits/** -text
+*.xlsx binary
+*.pdf binary

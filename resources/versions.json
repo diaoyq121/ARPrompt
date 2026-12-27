@@ -1,0 +1,68 @@
+{
+  "scope": "Archived Full all-class, 16 and 64 shots, seeds 42/1024/3407. Numerical replay of text features at 16 shots.",
+  "attribute_generation": {
+    "LLM": null,
+    "version": null,
+    "query": null,
+    "raw_outputs": null,
+    "sampling": null,
+    "prior_screening": null,
+    "note": "No original generation logs located. Null denotes unknown."
+  },
+  "class_descriptions": {
+    "upstream": "HealthX-Lab/BiomedCoOp",
+    "revision": "23710b0b867e8cb4a5ea95b0ccbaa5e35203db0d",
+    "path": "trainers/prompt_templates.py",
+    "sha256": "d86ace463948f992b43a7b19927265a77d355e0d76a2cad770c19e8dd21a582e",
+    "upstream_reported_model": "GPT-4",
+    "specific_snapshot": null,
+    "query_reference": "See README.md and the cited BiomedCoOp paper.",
+    "matched_rows": 2450
+  },
+  "code_sha256": {
+    "biomedcoop_capa.py": "d30858a6e5351c08bf892629fdeb34238c9e0415a2e645050aee10dfa2eae3e5",
+    "attr_prompt.py": "cde547dbf210432737bf651ced71b01e27dfda6d9d71149337c49fa99f55b84c",
+    "prompt_templates.py": "2f68f85e5fc969cba4816abefeb803fe4872bce494ed5ca2fcb1a4b730e9c5ac"
+  },
+  "archive": "output_manual_ablation/full_shot16_retrained_20260917",
+  "local_open_clip_declared_version": "2.24.0",
+  "local_open_clip_sha256": {
+    "version.py": "b084f4d3ab8c362b7843d785c86860a7f6f068cd92e7bddc9e7a6ac148d3c15b",
+    "factory.py": "3cb8129ac493ebe0e69460f440cda710a32bf93750f47a14adde5836032a45ae",
+    "model.py": "978261ca7a9096a24ad6dcec1b9ba2ab0aee62616b31d3f81026b28e5a0e3fcd",
+    "hf_model.py": "28992bc3509d06abc7ee73890caef0b4b3f01cbe4efce553e8989580b294ce4f",
+    "tokenizer.py": "e5f3572dfb5027b8cc06580e536fe9c9fb9b201c27e5108fc1d2bc71a752b633"
+  },
+  "replay_environment_and_local_cache_not_original_version_pins": {
+    "environment": {
+      "torch": "2.0.1+cu118",
+      "timm": "1.0.26",
+      "transformers": "4.35.2",
+      "huggingface_hub": "0.36.2",
+      "tokenizers": "0.15.2"
+    },
+    "python": "3.10.20",
+    "cache": {
+      "microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224": {
+        "revision": "9f341de24bfb00180f1b847274256e9b65a3a32e",
+        "files": {
+          "open_clip_config.json": "9a41f334a8c444678772c0ebb9ab854c97ab350bced3a17b803e258d39c23dc0",
+          "open_clip_pytorch_model.bin": "52cc993c5c5ff962bd0c60931874bc001e7e9b41666a385530f4a036294576be",
+          "special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+          "tokenizer.json": "defc1f91456606e7847af3a2fb4a8abb96441423aa5407a52498395ea68327ff",
+          "tokenizer_config.json": "e1790949631401af1bfb6c9c7aeec7fcf612e274d73579d99f704faea40c8ba7",
+          "vocab.txt": "7b36651908a88bc38bda41b728b2a598191e0d3b553cbacf7b1e5f026d5b5b9f"
+        }
+      },
+      "microsoft/BiomedNLP-BiomedBERT-base-uncased-abstract": {
+        "revision": "d673b8835373c6fa116d6d8006b33d48734e305d",
+        "files": {
+          "config.json": "56bab767c02bc792897638feb8addc06d483d9c73769a5f554bbabea1f5507a1",
+          "pytorch_model.bin": "d513412d396cecec5f67936ac871b4aaf1178dfb5193776e790fd2b28bba240c",
+          "tokenizer_config.json": "53b6f42b8b8daddbdc6d3532c324187a92b46c1602bd6e8d4ad5a413b4fc90e1",
+          "vocab.txt": "7b36651908a88bc38bda41b728b2a598191e0d3b553cbacf7b1e5f026d5b5b9f"
+        }
+      }
+    }
+  }
+}
