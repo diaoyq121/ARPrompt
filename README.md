@@ -4,17 +4,9 @@
 
 This repository provides the attribute banks, class descriptions, prompts and dataset splits used in ARPrompt. It covers 49 classes across ten source datasets and two additional datasets for transfer evaluation.
 
-**Quick access** · [LC25000 v3](resources/lc25000_v3) · [Original workbook](ARPrompt_resources.xlsx) · [Text supplement](resources/Supplement.pdf) · [Dataset splits](splits/index.csv) · [Base and Novel classes](resources/classes.csv)
+**Quick access** · [LC25000 v3](resources/lc25000_v3) · [Excel workbook](ARPrompt_resources.xlsx) · [Text supplement](resources/Supplement.pdf) · [Dataset splits](splits/index.csv) · [Base and Novel classes](resources/classes.csv)
 
-## LC25000 attribute update
-
-[**Download v3**](resources/LC25000_attributes_v3.zip) · [JSON](resources/lc25000_v3/lungcolon.json) · [Bilingual workbook](resources/lc25000_v3/LC25000_attributes_v3.xlsx) · [Class and candidate IDs](resources/lc25000_v3/class_pool.csv) · [Token IDs](resources/lc25000_v3/token_ids.json)
-
-The revised bank contains **239 distinct attributes**. Colon adenocarcinoma and benign colon tissue now have 50 distinct descriptions each, with no shared entries. Three benign lung descriptions now cover alveolar spaces, bronchiolar epithelium and septal capillaries.
-
-For new experiments, use the v3 files together. The reported results and archived top-5 IDs use the [original 189-candidate bank](resources/candidate_pools/lungcolon.json). Both versions use the same dataset split.
-
-## Text resources for the reported experiments
+## Text resources
 
 | Resource | Contents |
 |---|---|
@@ -39,7 +31,7 @@ Each file contains ordered `train`, `val` and `test` lists of `[relative_path, c
 | [CTKidney](splits/CTKidney/split_CTKidney.json) | 6221 | 2487 | 3738 | [JSON](resources/candidate_pools/ctkidney.json) | [JSON](splits/CTKidney/fewshot.json) |
 | [KneeXray](splits/KneeXray/split_KneeXray.json) | 5778 | 826 | 1656 | [JSON](resources/candidate_pools/kneexray.json) | [JSON](splits/KneeXray/fewshot.json) |
 | [Kvasir](splits/Kvasir/split_Kvasir.json) | 2000 | 800 | 1200 | [JSON](resources/candidate_pools/kvasir.json) | [JSON](splits/Kvasir/fewshot.json) |
-| [LC25000 (LungColon)](splits/LungColon/split_LungColon.json) | 12500 | 5000 | 7500 | [v3](resources/lc25000_v3/lungcolon.json) · [Original](resources/candidate_pools/lungcolon.json) | [JSON](splits/LungColon/fewshot.json) |
+| [LC25000 (LungColon)](splits/LungColon/split_LungColon.json) | 12500 | 5000 | 7500 | [v3](resources/lc25000_v3/lungcolon.json) · [Study](resources/candidate_pools/lungcolon.json) | [JSON](splits/LungColon/fewshot.json) |
 | [OCTMNIST](splits/OCTMNIST/split_OCTMNIST.json) | 97476 | 10832 | 1000 | [JSON](resources/candidate_pools/octmnist.json) | [JSON](splits/OCTMNIST/fewshot.json) |
 | [RETINA](splits/RETINA/split_RETINA.json) | 2108 | 841 | 1268 | [JSON](resources/candidate_pools/retina.json) | [JSON](splits/RETINA/fewshot.json) |
 | [ODIR-5K (target)](splits/ODIR-5K/split_ODIR_single_label_ood_full.json) | 1846 | 738 | 1108 | — | — |
@@ -52,6 +44,10 @@ Each file contains ordered `train`, `val` and `test` lists of `[relative_path, c
 Each `fewshot.json` stores zero-based indices into the training and validation lists for 1, 2, 4, 8, 16 and 64 shots per class and seeds 42, 1024 and 3407. BTMRI uses 16 validation images per class. The other datasets use up to four. BUSI participates in the all-class few-shot evaluation.
 
 #### LC25000
+
+The [LC25000 v3 bank](resources/lc25000_v3) contains 239 attributes across five tissue classes. [Download the complete set](resources/LC25000_attributes_v3.zip) or browse the [bilingual workbook](resources/lc25000_v3/LC25000_attributes_v3.xlsx), [class table](resources/lc25000_v3/class_pool.csv) and [token IDs](resources/lc25000_v3/token_ids.json).
+
+The reported LC25000 results and top-5 retrieval records use the [189-attribute study bank](resources/candidate_pools/lungcolon.json). Each bank has its own candidate IDs.
 
 We split the 1,246 reconstructed tissue tile groups from [LC25000-clean](https://github.com/GeorgeBatch/LC25000-clean/tree/main/kaggle) into 622 training, 250 validation and 374 test groups using seed 2026. All images from the same tile stay in one partition. The [group assignments](splits/LungColon/groups.csv) and [verification report](splits/LungColon/verification.json) document the split.
 
