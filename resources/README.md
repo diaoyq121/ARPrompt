@@ -2,6 +2,12 @@
 
 Start with [Supplement.pdf](Supplement.pdf). S1 gives the resource inventories and provenance, S2 describes the actual prompts and teacher selection, and S3 presents retrieval and a coverage check. The release covers the archived Full 16-shot and 64-shot all-class runs for ten datasets and three seeds. It contains text and numerical records only. No images, patient identifiers or model weights are required for the supplied checks.
 
+## LC25000 versions
+
+Use the [v3 bank](lc25000_v3/lungcolon.json) and its [class table](lc25000_v3/class_pool.csv) for new experiments. The `attributes_by_class` field contains the five ordered lists. The index of each string in `sorted_candidates` is its zero-based ID in the [v3 token file](lc25000_v3/token_ids.json). Rebuild the text embeddings when switching versions.
+
+The tables below and the supplement describe the [original bank](candidate_pools/lungcolon.json) used for the reported experiments.
+
 ## Reading the release
 
 | Question | Files |

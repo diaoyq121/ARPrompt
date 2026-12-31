@@ -4,9 +4,17 @@
 
 This repository provides the attribute banks, class descriptions, prompts and dataset splits used in ARPrompt. It covers 49 classes across ten source datasets and two additional datasets for transfer evaluation.
 
-**Quick access** · [Excel workbook](ARPrompt_resources.xlsx) · [Text supplement](resources/Supplement.pdf) · [Dataset splits](splits/index.csv) · [Base and Novel classes](resources/classes.csv)
+**Quick access** · [LC25000 v3](resources/lc25000_v3) · [Original workbook](ARPrompt_resources.xlsx) · [Text supplement](resources/Supplement.pdf) · [Dataset splits](splits/index.csv) · [Base and Novel classes](resources/classes.csv)
 
-## Text resources
+## LC25000 attribute update
+
+[**Download v3**](resources/LC25000_attributes_v3.zip) · [JSON](resources/lc25000_v3/lungcolon.json) · [Bilingual workbook](resources/lc25000_v3/LC25000_attributes_v3.xlsx) · [Class and candidate IDs](resources/lc25000_v3/class_pool.csv) · [Token IDs](resources/lc25000_v3/token_ids.json)
+
+The revised bank contains **239 distinct attributes**. Colon adenocarcinoma and benign colon tissue now have 50 distinct descriptions each, with no shared entries. Three benign lung descriptions now cover alveolar spaces, bronchiolar epithelium and septal capillaries.
+
+For new experiments, use the v3 files together. The reported results and archived top-5 IDs use the [original 189-candidate bank](resources/candidate_pools/lungcolon.json). Both versions use the same dataset split.
+
+## Text resources for the reported experiments
 
 | Resource | Contents |
 |---|---|
@@ -31,7 +39,7 @@ Each file contains ordered `train`, `val` and `test` lists of `[relative_path, c
 | [CTKidney](splits/CTKidney/split_CTKidney.json) | 6221 | 2487 | 3738 | [JSON](resources/candidate_pools/ctkidney.json) | [JSON](splits/CTKidney/fewshot.json) |
 | [KneeXray](splits/KneeXray/split_KneeXray.json) | 5778 | 826 | 1656 | [JSON](resources/candidate_pools/kneexray.json) | [JSON](splits/KneeXray/fewshot.json) |
 | [Kvasir](splits/Kvasir/split_Kvasir.json) | 2000 | 800 | 1200 | [JSON](resources/candidate_pools/kvasir.json) | [JSON](splits/Kvasir/fewshot.json) |
-| [LC25000 (LungColon)](splits/LungColon/split_LungColon.json) | 12500 | 5000 | 7500 | [JSON](resources/candidate_pools/lungcolon.json) | [JSON](splits/LungColon/fewshot.json) |
+| [LC25000 (LungColon)](splits/LungColon/split_LungColon.json) | 12500 | 5000 | 7500 | [v3](resources/lc25000_v3/lungcolon.json) · [Original](resources/candidate_pools/lungcolon.json) | [JSON](splits/LungColon/fewshot.json) |
 | [OCTMNIST](splits/OCTMNIST/split_OCTMNIST.json) | 97476 | 10832 | 1000 | [JSON](resources/candidate_pools/octmnist.json) | [JSON](splits/OCTMNIST/fewshot.json) |
 | [RETINA](splits/RETINA/split_RETINA.json) | 2108 | 841 | 1268 | [JSON](resources/candidate_pools/retina.json) | [JSON](splits/RETINA/fewshot.json) |
 | [ODIR-5K (target)](splits/ODIR-5K/split_ODIR_single_label_ood_full.json) | 1846 | 738 | 1108 | — | — |

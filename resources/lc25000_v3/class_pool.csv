@@ -1,0 +1,240 @@
+﻿task,class_id,class_name,source_position,attribute_id,attribute,changed,revised_zh
+lungcolon,0,colon adenocarcinoma,1,69,Glandular_Architecture: Gland profiles have angular corners and jagged outer borders,1,腺体外轮廓呈棱角状，边缘参差
+lungcolon,0,colon adenocarcinoma,2,164,Nuclear_Atypia: Large nuclei alternate abruptly with much smaller nuclei in the same gland,1,同一腺体内大小悬殊的细胞核交错排列
+lungcolon,0,colon adenocarcinoma,3,194,Stromal_Reaction: Broad bands of pink fibrous tissue separate irregular gland clusters,1,宽阔的粉红色纤维带分隔不规则腺体簇
+lungcolon,0,colon adenocarcinoma,4,35,Cytoplasmic_Characteristics: Long stretches of crowded gland lining contain few recognizable goblet cells,1,大片拥挤的腺体内衬中少见可辨认的杯状细胞
+lungcolon,0,colon adenocarcinoma,5,109,Growth_Pattern: Gland clusters intersect at multiple angles across the tissue field,1,视野中多组腺体以不同角度交错分布
+lungcolon,0,colon adenocarcinoma,6,91,Glandular_Architecture: Tiny glandular profiles lie next to markedly dilated glands,1,细小腺体紧邻明显扩张的腺体
+lungcolon,0,colon adenocarcinoma,7,169,Nuclear_Atypia: Nuclear outlines show deep indentations and angular bends,1,核轮廓可见较深凹陷和棱角状折曲
+lungcolon,0,colon adenocarcinoma,8,202,Stromal_Reaction: Dense wavy collagen bundles wrap around sharply angulated glands,1,致密波浪状胶原束包绕锐角状腺体
+lungcolon,0,colon adenocarcinoma,9,21,Cytoplasmic_Characteristics: Enlarged nuclei occupy most of the cell with only a thin rim of cytoplasm,1,增大的细胞核占据大部分胞体，周围仅余薄层胞质
+lungcolon,0,colon adenocarcinoma,10,98,Growth_Pattern: Back-to-back glands form crowded blocks with little intervening stroma,1,背靠背排列的腺体形成拥挤团块，其间间质很少
+lungcolon,0,colon adenocarcinoma,11,49,Glandular_Architecture: A single gland divides into several irregular side branches,1,同一腺体分出多条形态不规则的侧支
+lungcolon,0,colon adenocarcinoma,12,146,Nuclear_Atypia: Clusters of intensely purple nuclei stand out along the gland lining,1,成簇的深紫色细胞核在腺体内衬中突出可见
+lungcolon,0,colon adenocarcinoma,13,231,Stromal_Reaction: Plump spindle cells accumulate along the edges of distorted glands,1,饱满梭形细胞聚集在扭曲腺体的边缘
+lungcolon,0,colon adenocarcinoma,14,18,Cytoplasmic_Characteristics: Dense intensely pink cytoplasm surrounds atypical glandular nuclei,1,浓染粉红色胞质环绕异型腺上皮细胞核
+lungcolon,0,colon adenocarcinoma,15,132,Growth_Pattern: Small detached epithelial buds lie beyond the edges of larger glands,1,较大腺体边缘之外可见脱离主体的小上皮芽簇
+lungcolon,0,colon adenocarcinoma,16,65,Glandular_Architecture: Epithelial bridges divide a gland into multiple punched-out lumina,1,上皮桥将腺体分隔为多个筛孔样腺腔
+lungcolon,0,colon adenocarcinoma,17,147,Nuclear_Atypia: Coarse chromatin clumps alternate with pale spaces inside enlarged nuclei,1,增大的细胞核中粗块状染色质与浅染区相间
+lungcolon,0,colon adenocarcinoma,18,223,Stromal_Reaction: Loose pale myxoid areas interrupt otherwise dense fibrous stroma,1,致密纤维间质中夹杂疏松浅染的黏液样区域
+lungcolon,0,colon adenocarcinoma,19,36,Cytoplasmic_Characteristics: Mucin vacuoles vary markedly in size among adjacent epithelial cells,1,相邻上皮细胞内黏液空泡大小差异明显
+lungcolon,0,colon adenocarcinoma,20,138,Growth_Pattern: Thin cords of atypical epithelial cells traverse dense fibrous tissue,1,细索状异型上皮细胞穿行于致密纤维组织中
+lungcolon,0,colon adenocarcinoma,21,88,Glandular_Architecture: Slit-like lumina follow a winding course through thick epithelium,1,裂隙状腺腔在厚层上皮中迂曲延伸
+lungcolon,0,colon adenocarcinoma,22,148,Nuclear_Atypia: Conspicuous pink nucleoli are visible in several large vesicular nuclei,1,多个增大的空泡状核内可见明显的粉红色核仁
+lungcolon,0,colon adenocarcinoma,23,227,Stromal_Reaction: Mixed inflammatory cells cluster around disrupted gland walls,1,混合性炎症细胞聚集于破损腺壁周围
+lungcolon,0,colon adenocarcinoma,24,14,Cytoplasmic_Characteristics: Clear vacuoles occur at irregular levels within disorganized glandular cells,1,排列紊乱的腺上皮细胞内透明空泡分布高度不一
+lungcolon,0,colon adenocarcinoma,25,134,Growth_Pattern: Solid epithelial sheets merge with areas of poorly formed glands,1,实性上皮片与腺体形成不良的区域相互延续
+lungcolon,0,colon adenocarcinoma,26,68,Glandular_Architecture: Gland lumina contain granular pink debris mixed with dark nuclear fragments,1,腺腔内可见粉红色颗粒状碎屑及深染核碎片
+lungcolon,0,colon adenocarcinoma,27,177,Nuclear_Atypia: Overlapping nuclei form several crowded tiers along a gland wall,1,腺壁上细胞核重叠拥挤，呈多层排列
+lungcolon,0,colon adenocarcinoma,28,192,Stromal_Reaction: A thick asymmetric fibrous cuff surrounds a small isolated gland,1,孤立小腺体周围可见厚薄不均的纤维性套层
+lungcolon,0,colon adenocarcinoma,29,10,Cytoplasmic_Characteristics: Cell borders become indistinct within compact multilayered epithelial clusters,1,致密多层上皮细胞簇中细胞边界模糊
+lungcolon,0,colon adenocarcinoma,30,97,Growth_Pattern: An uneven leading edge sends small glandular projections into the stroma,1,不平整的前缘向间质伸出细小腺样突起
+lungcolon,0,colon adenocarcinoma,31,74,Glandular_Architecture: Irregular epithelial tufts protrude into the gland lumen,1,不规则上皮簇突向腺腔
+lungcolon,0,colon adenocarcinoma,32,151,Nuclear_Atypia: Elongated nuclei point in different directions within a short epithelial segment,1,同一小段上皮内长形细胞核的朝向不一
+lungcolon,0,colon adenocarcinoma,33,209,Stromal_Reaction: Fibrous spurs extend into deep clefts between lobulated gland profiles,1,纤维性突起伸入分叶状腺体之间的深裂隙
+lungcolon,0,colon adenocarcinoma,34,9,Cytoplasmic_Characteristics: Bulging apical cytoplasm creates an uneven luminal edge,1,膨出的顶端胞质形成高低不平的腔面边缘
+lungcolon,0,colon adenocarcinoma,35,119,Growth_Pattern: Isolated angular epithelial cells lie in stroma away from formed glands,1,孤立的棱角状上皮细胞散在于远离成形腺体的间质中
+lungcolon,0,colon adenocarcinoma,36,82,Glandular_Architecture: One wall of a gland is several cell layers thicker than the opposite wall,1,腺体一侧的上皮较对侧增厚数个细胞层
+lungcolon,0,colon adenocarcinoma,37,155,Nuclear_Atypia: Epithelial nuclei extend to the luminal edge in crowded glands,1,拥挤腺体中的上皮细胞核延伸至腔面边缘
+lungcolon,0,colon adenocarcinoma,38,236,Stromal_Reaction: Small vessels course through fibrous bands between haphazard gland groups,1,小血管穿行于排列杂乱的腺体群间纤维带中
+lungcolon,0,colon adenocarcinoma,39,45,Cytoplasmic_Characteristics: Short cuboidal cells abut tall crowded cells along the same irregular lumen,1,同一不规则腺腔边缘可见低立方形细胞与高而拥挤的细胞相接
+lungcolon,0,colon adenocarcinoma,40,103,Growth_Pattern: Detached epithelial clusters float within broad extracellular mucin lakes,1,脱落的上皮细胞簇漂浮于大片细胞外黏液湖中
+lungcolon,0,colon adenocarcinoma,41,67,Glandular_Architecture: Fused glands share broad epithelial partitions between adjacent lumina,1,融合腺体的相邻腺腔之间共用宽厚的上皮隔
+lungcolon,0,colon adenocarcinoma,42,167,Nuclear_Atypia: Mitotic figures appear at several levels of a distorted gland lining,1,扭曲腺体内衬的不同高度均可见核分裂象
+lungcolon,0,colon adenocarcinoma,43,200,Stromal_Reaction: Dense lymphoid aggregates lie beside irregular epithelial nests in fibrous tissue,1,纤维组织内不规则上皮巢旁可见致密淋巴细胞聚集
+lungcolon,0,colon adenocarcinoma,44,19,Cytoplasmic_Characteristics: Detached eosinophilic cell fragments collect inside a gland with ragged edges,1,边缘破碎的腺腔内聚集脱落的嗜酸性细胞碎片
+lungcolon,0,colon adenocarcinoma,45,96,Growth_Pattern: An abrupt transition separates orderly crypts from a mass of distorted glands,1,排列整齐的隐窝与成团扭曲腺体之间呈突变式过渡
+lungcolon,0,colon adenocarcinoma,46,63,Glandular_Architecture: Distorted gland tips taper into narrow irregular offshoots,1,扭曲的腺体末端逐渐变细，形成不规则细支
+lungcolon,0,colon adenocarcinoma,47,183,Nuclear_Atypia: Rounded vesicular nuclei and long dark spindle-shaped nuclei coexist in one epithelial cluster,1,同一上皮簇中可见圆形空泡状核和深染长梭形核
+lungcolon,0,colon adenocarcinoma,48,205,Stromal_Reaction: Extracellular mucin pools dissect through collagen around broken gland profiles,1,细胞外黏液池在破碎腺体周围的胶原束间延展
+lungcolon,0,colon adenocarcinoma,49,42,Cytoplasmic_Characteristics: Patches of vacuolated mucin-rich cells alternate abruptly with compact dark epithelial groups,1,富含黏液的空泡状细胞区与致密深染上皮细胞群突然交替
+lungcolon,0,colon adenocarcinoma,50,116,Growth_Pattern: Irregular epithelial nests interrupt bundles of smooth muscle,1,不规则上皮巢穿插于平滑肌束之间
+lungcolon,1,colon benign tissue,1,92,Glandular_Architecture: Transverse crypt sections form smooth round or oval rings,1,隐窝横切面呈边缘平滑的圆环或椭圆环
+lungcolon,1,colon benign tissue,2,156,Nuclear_Atypia: Epithelial nuclei within one crypt are similar in size,1,同一隐窝内的上皮细胞核大小相近
+lungcolon,1,colon benign tissue,3,230,Stromal_Reaction: Narrow strips of lamina propria separate neighboring crypts,1,相邻隐窝之间可见窄条状固有层
+lungcolon,1,colon benign tissue,4,37,Cytoplasmic_Characteristics: Numerous pale goblet cells punctuate the crypt lining,1,隐窝内衬可见大量浅染杯状细胞
+lungcolon,1,colon benign tissue,5,122,Growth_Pattern: Longitudinal crypts run in parallel toward the mucosal surface,1,纵切隐窝彼此平行并朝黏膜表面延伸
+lungcolon,1,colon benign tissue,6,80,Glandular_Architecture: Neighboring crypts cut in the same plane have similar diameters,1,同一切面上相邻隐窝的直径相近
+lungcolon,1,colon benign tissue,7,170,Nuclear_Atypia: Nuclei have smooth oval contours with gently rounded ends,1,细胞核呈光滑卵圆形，两端圆钝
+lungcolon,1,colon benign tissue,8,211,Stromal_Reaction: Fine connective tissue fibers form a delicate mesh between crypts,1,细小结缔组织纤维在隐窝间形成纤细网状结构
+lungcolon,1,colon benign tissue,9,0,Cytoplasmic_Characteristics: A broad band of cytoplasm separates basal nuclei from the crypt lumen,1,较宽的胞质带将基底部细胞核与隐窝腔分隔开
+lungcolon,1,colon benign tissue,10,105,Growth_Pattern: Evenly spaced crypt profiles repeat across the mucosal field,1,隐窝轮廓在黏膜视野内等距重复排列
+lungcolon,1,colon benign tissue,11,79,Glandular_Architecture: Longitudinal sections show straight tubular crypts with a single axis,1,隐窝纵切面呈沿单一轴线延伸的直管状
+lungcolon,1,colon benign tissue,12,168,Nuclear_Atypia: Neighboring columnar cells show similar nuclear staining intensity,1,相邻柱状细胞的细胞核染色深浅相近
+lungcolon,1,colon benign tissue,13,234,Stromal_Reaction: Slender stromal nuclei lie close to the outer surface of regular crypts,1,细长的间质细胞核贴近规则隐窝外侧
+lungcolon,1,colon benign tissue,14,3,Cytoplasmic_Characteristics: Absorptive cells show lightly eosinophilic cytoplasm between clear goblet cells,1,透明杯状细胞之间的吸收细胞胞质呈淡嗜酸性
+lungcolon,1,colon benign tissue,15,102,Growth_Pattern: Crypt epithelium continues smoothly into the surface lining at each opening,1,隐窝上皮在开口处平滑延续至表面上皮
+lungcolon,1,colon benign tissue,16,64,Glandular_Architecture: Each transverse crypt profile surrounds one central lumen,1,每个隐窝横切面围绕一个中央腔隙
+lungcolon,1,colon benign tissue,17,157,Nuclear_Atypia: Fine chromatin is distributed evenly within the crypt cell nuclei,1,隐窝上皮细胞核内的染色质细腻且均匀分布
+lungcolon,1,colon benign tissue,18,220,Stromal_Reaction: Loose cellular connective tissue fills the spaces around intact crypts,1,疏松且富含细胞的结缔组织填充于完整隐窝周围
+lungcolon,1,colon benign tissue,19,44,Cytoplasmic_Characteristics: Rounded mucin droplets of similar size occupy neighboring goblet cells,1,相邻杯状细胞内可见大小相近的圆形黏液滴
+lungcolon,1,colon benign tissue,20,104,Growth_Pattern: Epithelial cells remain arranged around the lumina of discrete tubular crypts,1,上皮细胞围绕各自独立的管状隐窝腔排列
+lungcolon,1,colon benign tissue,21,48,Glandular_Architecture: A narrow lumen runs centrally along the length of the crypt,1,细窄的腔隙沿隐窝长轴居中延伸
+lungcolon,1,colon benign tissue,22,165,Nuclear_Atypia: Mature surface epithelial nuclei have inconspicuous nucleoli,1,成熟表面上皮的细胞核内核仁不显著
+lungcolon,1,colon benign tissue,23,235,Stromal_Reaction: Small lymphocytes and plasma cells are scattered throughout the lamina propria,1,小淋巴细胞和浆细胞散在分布于固有层
+lungcolon,1,colon benign tissue,24,40,Cytoplasmic_Characteristics: Pale mucin fills the apical portion of goblet cells facing the lumen,1,浅染黏液位于杯状细胞朝向腔面的顶端
+lungcolon,1,colon benign tissue,25,127,Growth_Pattern: Open glandular lumina remain visible throughout closely packed crypt groups,1,即使隐窝排列紧密，各隐窝内仍可见开放的腔隙
+lungcolon,1,colon benign tissue,26,83,Glandular_Architecture: Pale homogeneous mucus occupies the center of an intact crypt,1,完整隐窝的中央可见浅染均质黏液
+lungcolon,1,colon benign tissue,27,140,Nuclear_Atypia: A single row of nuclei follows the basal edge of the crypt epithelium,1,一排细胞核沿隐窝上皮基底部排列
+lungcolon,1,colon benign tissue,28,193,Stromal_Reaction: A thin even rim of supporting tissue follows the crypt outline,1,薄而均匀的支持组织沿隐窝轮廓分布
+lungcolon,1,colon benign tissue,29,20,Cytoplasmic_Characteristics: Distinct goblet cell outlines alternate with narrow columnar absorptive cells,1,轮廓清楚的杯状细胞与狭长柱状吸收细胞交错排列
+lungcolon,1,colon benign tissue,30,137,Growth_Pattern: The rounded bases of neighboring crypts align along a common level,1,相邻隐窝的圆钝底部排列在同一水平
+lungcolon,1,colon benign tissue,31,90,Glandular_Architecture: The inner rim of a crypt forms a continuous smooth arc,1,隐窝腔面形成连续平滑的弧线
+lungcolon,1,colon benign tissue,32,185,Nuclear_Atypia: The long axes of adjacent nuclei align with the columnar cells,1,相邻细胞核的长轴与柱状细胞的排列方向一致
+lungcolon,1,colon benign tissue,33,237,Stromal_Reaction: The epithelial base meets the lamina propria along a smooth continuous line,1,上皮基底部与固有层之间的交界平滑连续
+lungcolon,1,colon benign tissue,34,1,Cytoplasmic_Characteristics: A fine pink brush border traces the luminal edge of surface absorptive cells,1,表面吸收细胞的腔面可见细薄粉红色刷状缘
+lungcolon,1,colon benign tissue,35,133,Growth_Pattern: Small round immune cells occupy the spaces outside intact crypt walls,1,完整隐窝壁外的间隙内可见小圆形免疫细胞
+lungcolon,1,colon benign tissue,36,50,Glandular_Architecture: A single layer of columnar cells lines the crypt circumference,1,隐窝周围由单层柱状细胞衬覆
+lungcolon,1,colon benign tissue,37,159,Nuclear_Atypia: Goblet cell nuclei sit beneath pale apical mucin caps,1,杯状细胞核位于浅染的顶端黏液帽下方
+lungcolon,1,colon benign tissue,38,210,Stromal_Reaction: Fine capillaries run along the sides of parallel crypts,1,纤细毛细血管沿平行隐窝的侧面走行
+lungcolon,1,colon benign tissue,39,2,Cytoplasmic_Characteristics: A uniform band of tall columnar cytoplasm lines the mucosal surface,1,高度一致的柱状细胞胞质带衬覆黏膜表面
+lungcolon,1,colon benign tissue,40,125,Growth_Pattern: Mucus follows the tubular spaces enclosed by continuous crypt epithelium,1,黏液沿连续隐窝上皮围成的管腔分布
+lungcolon,1,colon benign tissue,41,51,Glandular_Architecture: Adjacent crypts retain individually traceable outer contours,1,相邻隐窝的外轮廓可分别清楚辨认
+lungcolon,1,colon benign tissue,42,173,Nuclear_Atypia: Occasional mitotic figures lie near the base of a well-oriented crypt,1,纵切方向清楚的隐窝底部偶见核分裂象
+lungcolon,1,colon benign tissue,43,191,Stromal_Reaction: A rounded mucosal lymphoid follicle gently displaces nearby intact crypts,1,圆形黏膜淋巴滤泡将邻近完整隐窝轻度推向两侧
+lungcolon,1,colon benign tissue,44,33,Cytoplasmic_Characteristics: Intact apical cytoplasm borders a lumen containing smooth strands of mucus,1,完整的顶端胞质围绕含细滑黏液丝的腔隙
+lungcolon,1,colon benign tissue,45,93,Growth_Pattern: A repeating crypt pattern extends continuously across adjoining areas of mucosa,1,相邻黏膜区域内重复的隐窝排列模式连续延伸
+lungcolon,1,colon benign tissue,46,78,Glandular_Architecture: Longitudinal crypt profiles terminate in rounded blind ends,1,纵切的隐窝末端呈圆钝盲端
+lungcolon,1,colon benign tissue,47,171,Nuclear_Atypia: Nuclei of neighboring absorptive cells show a consistent elongated shape,1,相邻吸收细胞的细胞核呈较一致的长椭圆形
+lungcolon,1,colon benign tissue,48,196,Stromal_Reaction: Cell-rich lamina propria extends uninterrupted between mucus-filled crypts,1,富含细胞的固有层在含黏液的隐窝之间连续分布
+lungcolon,1,colon benign tissue,49,41,Cytoplasmic_Characteristics: Pale secretory cells are interspersed with absorptive cells along the entire crypt,1,浅染分泌细胞与吸收细胞沿整个隐窝交错分布
+lungcolon,1,colon benign tissue,50,94,Growth_Pattern: A thin continuous band of smooth muscle lies beneath the crypt bases,1,隐窝基底下方可见一条连续的薄层平滑肌带
+lungcolon,2,lung adenocarcinoma,1,55,Glandular_Architecture: Complex glandular structures with irregular branching.,0,
+lungcolon,2,lung adenocarcinoma,2,57,Glandular_Architecture: Crowded tubular glands with loss of polarity.,0,
+lungcolon,2,lung adenocarcinoma,3,84,Glandular_Architecture: Papillary formations with central fibrovascular cores.,0,
+lungcolon,2,lung adenocarcinoma,4,154,Nuclear_Atypia: Enlarged nuclei with prominent nucleoli.,0,
+lungcolon,2,lung adenocarcinoma,5,160,Nuclear_Atypia: Hyperchromatic nuclei with irregular contours.,0,
+lungcolon,2,lung adenocarcinoma,6,166,Nuclear_Atypia: Mitoses with atypical spindle formations.,0,
+lungcolon,2,lung adenocarcinoma,7,203,Stromal_Reaction: Desmoplastic response surrounding tumor glands.,0,
+lungcolon,2,lung adenocarcinoma,8,219,Stromal_Reaction: Inflammatory infiltrate with lymphocyte predominance.,0,
+lungcolon,2,lung adenocarcinoma,9,207,Stromal_Reaction: Fibrotic stroma compressing neoplastic glands.,0,
+lungcolon,2,lung adenocarcinoma,10,6,Cytoplasmic_Characteristics: Abundant eosinophilic cytoplasm with vacuolation.,0,
+lungcolon,2,lung adenocarcinoma,11,12,Cytoplasmic_Characteristics: Clear cytoplasm with distinct cell borders in glandular structures.,0,
+lungcolon,2,lung adenocarcinoma,12,28,Cytoplasmic_Characteristics: Granular cytoplasm in cells forming acinar structures.,0,
+lungcolon,2,lung adenocarcinoma,13,112,Growth_Pattern: Infiltrative growth permeating stroma while maintaining gland architecture.,0,
+lungcolon,2,lung adenocarcinoma,14,135,Growth_Pattern: Solid nests with central necrosis.,0,
+lungcolon,2,lung adenocarcinoma,15,120,Growth_Pattern: Lepidic growth pattern with tumor cells lining alveolar spaces.,0,
+lungcolon,2,lung adenocarcinoma,16,62,Glandular_Architecture: Distorted cribriform pattern with back-to-back glandular structures.,0,
+lungcolon,2,lung adenocarcinoma,17,181,Nuclear_Atypia: Polychromatic nuclear staining.,0,
+lungcolon,2,lung adenocarcinoma,18,228,Stromal_Reaction: Myxoid changes with increased stromal mucin production.,0,
+lungcolon,2,lung adenocarcinoma,19,43,Cytoplasmic_Characteristics: Pigment deposition within cytoplasm of tumor cells.,0,
+lungcolon,2,lung adenocarcinoma,20,123,Growth_Pattern: Micropapillary formations disconnected from basement membrane.,0,
+lungcolon,2,lung adenocarcinoma,21,77,Glandular_Architecture: Linear gland formations interspersed with fibrotic stroma.,0,
+lungcolon,2,lung adenocarcinoma,22,142,Nuclear_Atypia: Anisonucleosis with marked variation in nuclear size and shape.,0,
+lungcolon,2,lung adenocarcinoma,23,197,Stromal_Reaction: Dense collagen deposition with few inflammatory cells.,0,
+lungcolon,2,lung adenocarcinoma,24,24,Cytoplasmic_Characteristics: Foamy cytoplasmic appearance due to lipid accumulation.,0,
+lungcolon,2,lung adenocarcinoma,25,111,Growth_Pattern: Haphazard gland formations in disordered alignment.,0,
+lungcolon,2,lung adenocarcinoma,26,59,Glandular_Architecture: Dilated glandular structures with cystic formation.,0,
+lungcolon,2,lung adenocarcinoma,27,163,Nuclear_Atypia: Irregular nuclear membrane contouring.,0,
+lungcolon,2,lung adenocarcinoma,28,238,Stromal_Reaction: Vascular proliferation within stromal regions.,0,
+lungcolon,2,lung adenocarcinoma,29,16,Cytoplasmic_Characteristics: Compact cytoplasm with apical snouts.,0,
+lungcolon,2,lung adenocarcinoma,30,114,Growth_Pattern: Invasive growth with skip lesions.,0,
+lungcolon,2,lung adenocarcinoma,31,73,Glandular_Architecture: Interconnected gland formations forming complex networks.,0,
+lungcolon,2,lung adenocarcinoma,32,179,Nuclear_Atypia: Pleomorphic nuclei with intranuclear inclusions.,0,
+lungcolon,2,lung adenocarcinoma,33,213,Stromal_Reaction: Hyalinized stroma surrounding tumor cells.,0,
+lungcolon,2,lung adenocarcinoma,34,47,Cytoplasmic_Characteristics: Vacuolated cytoplasm with mucin-filled spaces.,0,
+lungcolon,2,lung adenocarcinoma,35,121,Growth_Pattern: Linear invasive fronts with clear demarcation from regular tissue.,0,
+lungcolon,2,lung adenocarcinoma,36,86,Glandular_Architecture: Regularly spaced glands with uniform shape.,0,
+lungcolon,2,lung adenocarcinoma,37,145,Nuclear_Atypia: Chromatin clumping and margination.,0,
+lungcolon,2,lung adenocarcinoma,38,195,Stromal_Reaction: Cell-poor stroma with amorphous extracellular matrix.,0,
+lungcolon,2,lung adenocarcinoma,39,4,Cytoplasmic_Characteristics: Abundant cytoplasmic glycogen granules.,0,
+lungcolon,2,lung adenocarcinoma,40,113,Growth_Pattern: Interstitial expansion with gland compression.,0,
+lungcolon,2,lung adenocarcinoma,41,71,Glandular_Architecture: Honeycomb appearance with uniform glandular spacing.,0,
+lungcolon,2,lung adenocarcinoma,42,174,Nuclear_Atypia: Open chromatin with powdery texture.,0,
+lungcolon,2,lung adenocarcinoma,43,224,Stromal_Reaction: Mature adipose tissue interspersed with disorderly glandular invasion.,0,
+lungcolon,2,lung adenocarcinoma,44,15,Cytoplasmic_Characteristics: Compact cell clusters with basophilic cytoplasmic deposits.,0,
+lungcolon,3,lung benign tissue,1,190,Pulmonary_Architecture: Thin septa separate adjacent open alveolar spaces,1,相邻的肺泡腔开放，彼此之间由薄层肺泡隔分开。
+lungcolon,3,lung benign tissue,2,182,Nuclear_Atypia: Rounded nuclei with smooth contours and even chromatin distribution,0,
+lungcolon,3,lung benign tissue,3,222,Stromal_Reaction: Loose myxoid stroma with minimal inflammatory infiltrate,0,
+lungcolon,3,lung benign tissue,4,22,Cytoplasmic_Characteristics: Eosinophilic cytoplasm with distinct cell borders,0,
+lungcolon,3,lung benign tissue,5,100,Growth_Pattern: Confined to mucosal surface with no invasion into submucosa,0,
+lungcolon,3,lung benign tissue,6,54,Glandular_Architecture: Complex glandular structures with branching but orderly arrangement,0,
+lungcolon,3,lung benign tissue,7,172,Nuclear_Atypia: Nuclei with prominent nucleoli but not pleomorphic,0,
+lungcolon,3,lung benign tissue,8,206,Stromal_Reaction: Fibroblastic stroma with organized collagen deposition,0,
+lungcolon,3,lung benign tissue,9,13,Cytoplasmic_Characteristics: Clear cytoplasm with glycogen accumulation,0,
+lungcolon,3,lung benign tissue,10,106,Growth_Pattern: Exophytic growth projecting into lumen without infiltrative behavior,0,
+lungcolon,3,lung benign tissue,11,60,Glandular_Architecture: Disorganized glandular architecture with cystic dilation,0,
+lungcolon,3,lung benign tissue,12,153,Nuclear_Atypia: Enlarged nuclei with hyperchromatic appearance and nuclear grooves,0,
+lungcolon,3,lung benign tissue,13,199,Stromal_Reaction: Dense fibrous stroma with reactive fibroblasts,0,
+lungcolon,3,lung benign tissue,14,29,Cytoplasmic_Characteristics: Granular eosinophilic cytoplasm related to oncocytomas,0,
+lungcolon,3,lung benign tissue,15,126,Growth_Pattern: Nodular aggregates in a non-infiltrative manner within the mucosa,0,
+lungcolon,3,lung benign tissue,16,66,Glandular_Architecture: Flat sheet-like arrangements of glandular cells,0,
+lungcolon,3,lung benign tissue,17,143,Nuclear_Atypia: Basophilic nuclei with fine chromatin pattern,0,
+lungcolon,3,lung benign tissue,18,204,Stromal_Reaction: Edematous stroma with mild inflammatory response,0,
+lungcolon,3,lung benign tissue,19,39,Cytoplasmic_Characteristics: Pale cytoplasm with vacuolation indicative of mucin production,0,
+lungcolon,3,lung benign tissue,20,130,Growth_Pattern: Polypoid with clear multi-layered architecture,0,
+lungcolon,3,lung benign tissue,21,188,Pulmonary_Architecture: A single layer of cuboidal epithelial cells lines a terminal bronchiole,1,终末细支气管的管腔内衬单层立方上皮。
+lungcolon,3,lung benign tissue,22,144,Nuclear_Atypia: Bland nuclei with occasional prominent nucleoli,0,
+lungcolon,3,lung benign tissue,23,215,Stromal_Reaction: Hyalinized stroma with no inflammatory cells present,0,
+lungcolon,3,lung benign tissue,24,7,"Cytoplasmic_Characteristics: Basophilic, dense cytoplasm indicative of transitional epithelium",0,
+lungcolon,3,lung benign tissue,25,99,Growth_Pattern: Clustered epithelial nests within a lobular pattern,0,
+lungcolon,3,lung benign tissue,26,89,Glandular_Architecture: Straight tubular glands without branching,0,
+lungcolon,3,lung benign tissue,27,176,Nuclear_Atypia: Oval nuclei with smooth borders and small nucleoli,0,
+lungcolon,3,lung benign tissue,28,225,Stromal_Reaction: Minimal stromal cellularity with intact extracellular matrix,0,
+lungcolon,3,lung benign tissue,29,27,Cytoplasmic_Characteristics: Granular cytoplasm associated with pneumocytes,0,
+lungcolon,3,lung benign tissue,30,95,Growth_Pattern: Alveolar pattern with preservation of normal architectural features,0,
+lungcolon,3,lung benign tissue,31,75,Glandular_Architecture: Irregular glandular placement with complex overlapping patterns,0,
+lungcolon,3,lung benign tissue,32,150,"Nuclear_Atypia: Dense, hyperchromatic chromatin with clustered growth",0,
+lungcolon,3,lung benign tissue,33,232,Stromal_Reaction: Rich reticular stroma with organized fibrin deposition,0,
+lungcolon,3,lung benign tissue,34,8,Cytoplasmic_Characteristics: Bright eosinophilic cytoplasmic granules,0,
+lungcolon,3,lung benign tissue,35,108,Growth_Pattern: Flat epithelial sheets with consistent nuclear orientation,0,
+lungcolon,3,lung benign tissue,36,189,Pulmonary_Architecture: Small capillaries containing red blood cells run within the alveolar septa,1,肺泡隔内可见含红细胞的毛细血管。
+lungcolon,3,lung benign tissue,37,158,Nuclear_Atypia: Focal nuclear crowding with retention of nuclear polarity,0,
+lungcolon,3,lung benign tissue,38,201,Stromal_Reaction: Dense stromal fibrosis with targeted inflammation response,0,
+lungcolon,3,lung benign tissue,39,46,Cytoplasmic_Characteristics: Transitions between eosinophilic and basophilic regions with zonal distribution,0,
+lungcolon,3,lung benign tissue,40,139,Growth_Pattern: Well-defined structure with preserved architectural polarity,0,
+lungcolon,3,lung benign tissue,41,72,Glandular_Architecture: Honeycomb pattern with interspersed acinar units,0,
+lungcolon,3,lung benign tissue,42,184,"Nuclear_Atypia: Small, dark nuclei with condensed chromatin",0,
+lungcolon,3,lung benign tissue,43,212,Stromal_Reaction: Granulation tissue with organized vascular system,0,
+lungcolon,3,lung benign tissue,44,31,Cytoplasmic_Characteristics: Homogenous cytoplasm with uniform consistency,0,
+lungcolon,3,lung benign tissue,45,128,Growth_Pattern: Papillary configuration with fibrovascular core,0,
+lungcolon,4,lung squamous cell carcinoma,1,61,Glandular_Architecture: Distorted and cribriform glands with irregular contours,0,
+lungcolon,4,lung squamous cell carcinoma,2,152,Nuclear_Atypia: Enlarged nuclei with hyperchromatic and irregular nuclear membranes,0,
+lungcolon,4,lung squamous cell carcinoma,3,198,Stromal_Reaction: Dense desmoplastic stroma accompanying neoplastic cells,0,
+lungcolon,4,lung squamous cell carcinoma,4,5,Cytoplasmic_Characteristics: Abundant eosinophilic cytoplasm with intercellular bridges,0,
+lungcolon,4,lung squamous cell carcinoma,5,136,Growth_Pattern: Solid sheets of poorly differentiated cells,0,
+lungcolon,4,lung squamous cell carcinoma,6,52,Glandular_Architecture: Back-to-back glands with minimal stromal separation,0,
+lungcolon,4,lung squamous cell carcinoma,7,180,Nuclear_Atypia: Pleomorphic nuclei with prominent nucleoli,0,
+lungcolon,4,lung squamous cell carcinoma,8,229,Stromal_Reaction: Myxoid stroma infiltrated by neoplastic cells,0,
+lungcolon,4,lung squamous cell carcinoma,9,32,Cytoplasmic_Characteristics: Increased cytoplasmic mucin with vacuolation,0,
+lungcolon,4,lung squamous cell carcinoma,10,129,Growth_Pattern: Papillary projections lined by dysplastic cells,0,
+lungcolon,4,lung squamous cell carcinoma,11,87,Glandular_Architecture: Single-layered glands with necrotic debris centrally,0,
+lungcolon,4,lung squamous cell carcinoma,12,187,Nuclear_Atypia: Vesicular nuclei with clumped chromatin,0,
+lungcolon,4,lung squamous cell carcinoma,13,208,Stromal_Reaction: Fibrotic stroma with chronic inflammatory infiltrate,0,
+lungcolon,4,lung squamous cell carcinoma,14,34,Cytoplasmic_Characteristics: Keratinized cytoplasm forming keratin pearls,0,
+lungcolon,4,lung squamous cell carcinoma,15,115,Growth_Pattern: Invasive nests of carcinoma cells within fibrous stroma,0,
+lungcolon,4,lung squamous cell carcinoma,16,53,Glandular_Architecture: Complex glandular patterns with luminal secretions,0,
+lungcolon,4,lung squamous cell carcinoma,17,162,Nuclear_Atypia: Irregular nuclear borders with multi-nucleation,0,
+lungcolon,4,lung squamous cell carcinoma,18,221,Stromal_Reaction: Loose edematous stroma surrounding tumor clusters,0,
+lungcolon,4,lung squamous cell carcinoma,19,23,Cytoplasmic_Characteristics: Finely vacuolated cytoplasm with lipofuscin pigment,0,
+lungcolon,4,lung squamous cell carcinoma,20,124,Growth_Pattern: Micropapillary structures in alveolated spaces,0,
+lungcolon,4,lung squamous cell carcinoma,21,76,Glandular_Architecture: Irregularly angulated glands with decreased mucus production,0,
+lungcolon,4,lung squamous cell carcinoma,22,141,Nuclear_Atypia: Anisonucleosis with irregular chromatin distribution,0,
+lungcolon,4,lung squamous cell carcinoma,23,214,Stromal_Reaction: Hyalinized stroma with extensive collagenous fibrosis,0,
+lungcolon,4,lung squamous cell carcinoma,24,30,Cytoplasmic_Characteristics: Granular eosinophilic cytoplasm with microvacuoles,0,
+lungcolon,4,lung squamous cell carcinoma,25,110,Growth_Pattern: Haphazard distribution of small clusters of tumor cells,0,
+lungcolon,4,lung squamous cell carcinoma,26,56,Glandular_Architecture: Complex tubulovillous patterns with moderate dysplasia,0,
+lungcolon,4,lung squamous cell carcinoma,27,161,Nuclear_Atypia: Hyperchromatic nuclei with scant cytoplasm,0,
+lungcolon,4,lung squamous cell carcinoma,28,217,Stromal_Reaction: Infiltrative lymphoid aggregates with stromal fibrosis,0,
+lungcolon,4,lung squamous cell carcinoma,29,17,Cytoplasmic_Characteristics: Dense cytoplasmic densities obscuring nuclear detail,0,
+lungcolon,4,lung squamous cell carcinoma,30,101,Growth_Pattern: Cord-like infiltrating pattern along tissue planes,0,
+lungcolon,4,lung squamous cell carcinoma,31,58,Glandular_Architecture: Dilated glandular structures with cystic change,0,
+lungcolon,4,lung squamous cell carcinoma,32,149,"Nuclear_Atypia: Crumpled, angulated nuclei with mitotic figures",0,
+lungcolon,4,lung squamous cell carcinoma,33,216,Stromal_Reaction: Increased myxoid matrix with scant infiltrating neoplastic cells,0,
+lungcolon,4,lung squamous cell carcinoma,34,38,Cytoplasmic_Characteristics: Oxyphilic cytoplasm indicative of oncytic differentiation,0,
+lungcolon,4,lung squamous cell carcinoma,35,131,Growth_Pattern: Pseudoglandular mixed with solid growth areas,0,
+lungcolon,4,lung squamous cell carcinoma,36,81,Glandular_Architecture: Nested small glands within dense collagenous stroma,0,
+lungcolon,4,lung squamous cell carcinoma,37,175,Nuclear_Atypia: Optically clear nuclei with intranuclear inclusions,0,
+lungcolon,4,lung squamous cell carcinoma,38,233,Stromal_Reaction: Scattered fibroblast-like cells amidst collagen bundles,0,
+lungcolon,4,lung squamous cell carcinoma,39,26,Cytoplasmic_Characteristics: Glassy cytoplasm with pronounced cell borders,0,
+lungcolon,4,lung squamous cell carcinoma,40,117,Growth_Pattern: Irregular retiform pattern interspersed by thick collagen bands,0,
+lungcolon,4,lung squamous cell carcinoma,41,85,Glandular_Architecture: Perineural invasion by glandular structures,0,
+lungcolon,4,lung squamous cell carcinoma,42,178,"Nuclear_Atypia: Overlapping, vesicular nuclei with abundant mitosis",0,
+lungcolon,4,lung squamous cell carcinoma,43,218,Stromal_Reaction: Inflammatory infiltrate predominantly composed of neutrophils,0,
+lungcolon,4,lung squamous cell carcinoma,44,25,Cytoplasmic_Characteristics: Frothy cytoplasm with cytoplasmic borders poorly defined,0,
+lungcolon,4,lung squamous cell carcinoma,45,107,Growth_Pattern: Fascicular arrangements of spindle-like epithelial cells,0,
+lungcolon,4,lung squamous cell carcinoma,46,70,Glandular_Architecture: Glandular lumina with intraluminal necrotic debris,0,
+lungcolon,4,lung squamous cell carcinoma,47,186,Nuclear_Atypia: Variable nuclear pleomorphism with irregular sizes,0,
+lungcolon,4,lung squamous cell carcinoma,48,226,Stromal_Reaction: Minimal stromal response with predominance of neoplastic cells,0,
+lungcolon,4,lung squamous cell carcinoma,49,11,Cytoplasmic_Characteristics: Central keratinization within cell clusters,0,
+lungcolon,4,lung squamous cell carcinoma,50,118,Growth_Pattern: Irregularly shaped islands of carcinoma cells within vascular channels,0,
