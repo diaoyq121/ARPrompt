@@ -35,11 +35,11 @@ kvasir,4,normal pylorus,Novel,47,47,0,50,9817f3c identical
 kvasir,5,normal z line,Novel,48,48,0,50,9817f3c identical
 kvasir,6,polyps,Novel,48,48,0,50,9817f3c identical
 kvasir,7,ulcerative colitis,Novel,47,47,0,50,9817f3c identical
-lungcolon,0,colon adenocarcinoma,Base,50,50,50,50,9817f3c identical
-lungcolon,1,colon benign tissue,Base,50,50,50,50,9817f3c identical
-lungcolon,2,lung adenocarcinoma,Base,44,44,0,50,9817f3c identical
-lungcolon,3,lung benign tissue,Novel,45,45,0,50,9817f3c identical
-lungcolon,4,lung squamous cell carcinoma,Novel,50,50,0,50,9817f3c identical
+lungcolon,0,colon adenocarcinoma,Base,50,50,0,50,BIOMEDCOOP_ATTR
+lungcolon,1,colon benign tissue,Base,50,50,0,50,BIOMEDCOOP_ATTR
+lungcolon,2,lung adenocarcinoma,Base,44,44,0,50,BIOMEDCOOP_ATTR
+lungcolon,3,lung benign tissue,Novel,45,45,0,50,BIOMEDCOOP_ATTR
+lungcolon,4,lung squamous cell carcinoma,Novel,50,50,0,50,BIOMEDCOOP_ATTR
 octmnist,0,choroidal neovascularization,Base,47,47,0,50,9817f3c identical
 octmnist,1,diabetic macular edema,Base,48,48,0,50,9817f3c identical
 octmnist,2,drusen,Novel,45,45,0,50,9817f3c identical

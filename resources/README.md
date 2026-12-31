@@ -1,31 +1,43 @@
-# ARPrompt | Text resources and retrieval
+# ARPrompt text resources
 
-Start with [Supplement.pdf](Supplement.pdf). S1 gives the resource inventories and provenance, S2 describes the actual prompts and teacher selection, and S3 presents retrieval and a coverage check. The release covers the archived Full 16-shot and 64-shot all-class runs for ten datasets and three seeds. It contains text and numerical records only. No images, patient identifiers or model weights are required for the supplied checks.
+The [supplement](Supplement.pdf) describes the attribute banks, class prompts and retrieval procedure. The release contains 2,347 candidate attributes and 2,450 teacher descriptions across 49 classes in ten datasets.
 
-## LC25000 attributes
+## Finding an attribute
 
-The [v3 JSON file](lc25000_v3/lungcolon.json) contains 239 attributes across five classes. The `attributes_by_class` field preserves class order. Each string’s zero-based index in `sorted_candidates` links the [class table](lc25000_v3/class_pool.csv) to the [token sequences](lc25000_v3/token_ids.json).
+1. Choose a dataset in [summary.csv](summary.csv). Look up its class names and IDs in [classes.csv](classes.csv).
+2. Open the corresponding [JSON bank](candidate_pools). The entries in `attributes_by_class` follow the class lists. The `sorted_candidates` array contains the unique strings in retrieval order.
+3. Use `task` and `attribute_id` together to join [class membership](class_pool.csv), [candidate text](attributes.csv) and [retrieval counts](retrieval_counts.csv). The array index in `sorted_candidates` is the zero-based `attribute_id` for that dataset.
 
-The supplement, experiment tables and top-5 records use the [189-attribute study bank](candidate_pools/lungcolon.json).
+Class IDs also start at zero. Positions in a class list or teacher list start at one. The `first30_aux` flag identifies entries in the auxiliary tensor. Retrieval uses the entire dataset bank.
 
-## Reading the release
+## LC25000
 
-| Question | Files |
-|---|---|
-| What were the classes and bank sizes? | summary.csv and classes.csv. The class labels follow the dataset integer IDs. The Base/Novel column is provided for reference. |
-| Which attributes were available? | candidate_pools/*.json contains the exact archived lists, including their original within-class order and sorted retrieval IDs. class_pool.csv maps each occurrence to a candidate. attributes.csv gives the full strings, sharing and memberships. |
-| What went into the text encoder? | teacher_prompts/*.json and teacher_prompts.csv contain the ordered teacher descriptions. model_prompts.csv gives each literal class scaffold, initialized tokens and suffix. token_ids/*.json stores non-padding IDs. Pad on the right with zeros to length 256. |
-| Which models and source files? | versions.json supplies model identifiers, offline verification revisions and hashes. Null means the information was unavailable. The published class query is in S2. runs.csv gives archived hashes, with local paths omitted. |
-| What was selected? | selection.py contains compact PyTorch reference functions matching the archived bank, prompt and selection operations. coverage.csv gives the summary of each unperturbed test run. retrieval_counts.csv counts images retrieving each ID at any rank, including zero counts. |
-| How were the results checked? | verification.csv records the offline comparison with 30 saved 16-shot checkpoints. lc25000_16shot_top5.csv supplies ranked IDs for 7,500 test indices per seed. Each seed refers to the same held-out split. |
+The [LC25000 attribute bank](candidate_pools/lungcolon.json) contains 239 distinct descriptions. The [bilingual workbook](LC25000_attributes.xlsx) presents the two colon classes side by side and lists all five classes with their retrieval IDs. The [download package](LC25000_attributes.zip) includes the workbook, attribute table, JSON bank, token IDs and encoding checks.
 
-Join by task and attribute_id. Class IDs, attribute IDs and test indices start at zero. Original list positions, template positions and ranks start at one. No single candidate bank is pooled across datasets. The field first30_aux marks the separate auxiliary tensor. The coverage diagnostics outside the first 20 and 30 count images with a retrieved item outside the union of those prefixes across all class lists. They do not change the candidates.
+| Tissue class | Attributes |
+|---|---:|
+| Colon adenocarcinoma | 50 |
+| Colon benign tissue | 50 |
+| Lung adenocarcinoma | 44 |
+| Lung benign tissue | 45 |
+| Lung squamous cell carcinoma | 50 |
 
-## Reproduce the table checks
+BiomedCLIP produced 239 distinct token sequences and a 239 × 512 text feature matrix. The [encoding record](versions.json) documents the checks, text sources and model identifiers. LC25000 validation here covers the text bank and dataset split. No classification scores are reported for this bank.
 
-Run `python verify.py` from the extracted folder with standard Python 3. This checks all file hashes, reconstructs the banks, reconciles 60 sets of frequencies and independently recomputes the LC25000 16-shot coverage table from the released IDs. To compare all 2,450 inherited teacher rows with their source, download the exact file in reference 2 and run `python verify.py --upstream /path/to/prompt_templates.py`. The script reads the dictionary as literals without executing the downloaded file.
+## Prompts and models
 
-The checks do not rerun training, verify clinical accuracy or reconstruct the original generation process. The source column of classes.csv records comparison with an earlier dictionary snapshot. The identifier 9817f3c refers to a code revision.
+- [Teacher descriptions](teacher_prompts.csv) follow the order of the [per-dataset JSON files](teacher_prompts). Each class has 50 descriptions.
+- [Prompt inputs](model_prompts.csv) give each class scaffold, initialized tokens and suffix. The [token files](token_ids) store non-padding IDs. Pad on the right with zeros to length 256.
+- [Model and source metadata](versions.json) include the local encoder revisions, source hashes and available generation records. Null denotes unavailable information. In the class table, `9817f3c` identifies the source code commit used to check those entries.
+- [PyTorch reference functions](selection.py) implement bank construction, retrieval, aggregation, prompt assembly and teacher selection.
+
+## Retrieval records
+
+[Run metadata](runs.csv) and [coverage](coverage.csv) cover 54 all-class runs across nine datasets, with 16 and 64 shots and seeds 42, 1024 and 3407. [Verification](verification.csv) records comparisons against 27 saved 16-shot checkpoints. Each retrieval count measures how many images selected that candidate at any rank in the top five. The prefix diagnostics count images retrieving at least one candidate outside the union of the first 20 or 30 entries per class.
+
+## Verification
+
+From the `resources` directory, run `python -B verify.py` with standard Python 3. This checks the file hashes, reconstructs the ten banks and reconciles the retrieval tables. To check the teacher rows against the [BiomedCoOp source file](https://github.com/HealthX-Lab/BiomedCoOp/blob/23710b0b867e8cb4a5ea95b0ccbaa5e35203db0d/trainers/prompt_templates.py), run `python -B verify.py --upstream /path/to/prompt_templates.py`. The script reads the dictionary as literals without executing the file.
 
 ## Sources
 

@@ -42,46 +42,6 @@ def check_lungcolon(data, folder):
     print("LC25000: 1,246 reconstructed groups. No shared group or recorded file/pixel digest across partitions.")
 
 
-def check_lungcolon_v3():
-    folder = RES / "lc25000_v3"
-    original = json.loads((RES / "candidate_pools" / "lungcolon.json").read_text())
-    bank = json.loads((folder / "lungcolon.json").read_text())
-    audit = json.loads((folder / "audit.json").read_text())
-    texts = bank["attributes_by_class"]
-    pool = bank["sorted_candidates"]
-    assert bank["classes"] == original["classes"] == list(texts)
-    assert len(original["sorted_candidates"]) == 189
-    assert len(pool) == 239 and pool == sorted({t for group in texts.values() for t in group})
-    assert {c: len(group) for c, group in texts.items()} == audit["class_counts"]
-    assert not set(texts["colon adenocarcinoma"]).intersection(texts["colon benign tissue"])
-    assert all("crypt" not in t.lower() for t in texts["lung benign tissue"])
-    changes = {}
-    expected_rows = []
-    for label, cls in enumerate(bank["classes"]):
-        old = original["attributes_by_class"][cls]
-        assert len(old) == len(texts[cls])
-        changes[cls] = []
-        for pos, text in enumerate(texts[cls], 1):
-            changed = old[pos - 1] != text
-            if changed:
-                changes[cls].append(pos)
-            expected_rows.append((label, cls, pos, text, int(changed)))
-    assert changes == audit["changed_positions_one_based"]
-    assert changes["lung benign tissue"] == [1, 21, 36]
-    rows = table(folder / "class_pool.csv")
-    assert len(rows) == len(expected_rows) == len(pool)
-    assert {int(row["attribute_id"]) for row in rows} == set(range(len(pool)))
-    for row, expected in zip(rows, expected_rows):
-        assert row["task"] == "lungcolon" and pool[int(row["attribute_id"])] == row["attribute"]
-        assert (int(row["class_id"]), row["class_name"], int(row["source_position"]),
-                row["attribute"], int(row["changed"])) == expected
-    tokens = json.loads((folder / "token_ids.json").read_text())
-    sequences = tokens["attribute_ids_in_pool_order"]
-    assert len(sequences) == len(set(map(tuple, sequences))) == len(pool)
-    assert all(0 < len(seq) <= tokens["length"] for seq in sequences)
-    print("Verified LC25000 v3 with 239 distinct candidates and token sequences.")
-
-
 def check_fewshot(task, data, folder, labels):
     plans = json.loads((folder / "fewshot.json").read_text())
     assert set(plans) == set(SHOTS)
@@ -104,7 +64,6 @@ def main(data_root):
     for line in (ROOT / "SHA256SUMS").read_text().splitlines():
         expected, name = line.split("  ", 1)
         assert hashlib.sha256((ROOT / name).read_bytes()).hexdigest() == expected, name
-    check_lungcolon_v3()
     catalog = {r["task"]: r for r in table(SPLITS / "index.csv")}
     labels = defaultdict(dict)
     for row in table(RES / "classes.csv"):

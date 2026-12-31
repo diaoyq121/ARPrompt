@@ -6,6 +6,6 @@ covid,COVID_19,4,206,0,1,205,200,a X-ray image of a,1.25,2,2
 ctkidney,CTKidney,4,200,0,0,200,200,a ct image of a,1.5,2,2
 kneexray,KneeXray,5,272,0,0,272,250,a X-ray image of a,1.5,3,2
 kvasir,Kvasir,8,388,0,1,387,400,a endoscopy image of a,1.5,4,4
-lungcolon,LungColon,5,239,0,50,189,250,a histopathology image of a,1.5,3,2
+lungcolon,LungColon,5,239,0,0,239,250,a histopathology image of a,1.5,3,2
 octmnist,OCTMNIST,4,187,0,0,187,200,a oct image of a,1.5,2,2
 retina,RETINA,4,203,0,0,203,200,a fundus image of a,1.5,2,2

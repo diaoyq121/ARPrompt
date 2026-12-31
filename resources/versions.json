@@ -1,5 +1,5 @@
 {
-  "scope": "Archived Full all-class, 16 and 64 shots, seeds 42/1024/3407. Numerical replay of text features at 16 shots.",
+  "scope": "Text resources for 10 datasets. Retrieval logs for 9 datasets (16 and 64 shots, seeds 42, 1024 and 3407). Checkpoint comparisons cover the 16-shot runs.",
   "attribute_generation": {
     "LLM": null,
     "version": null,
@@ -7,7 +7,19 @@
     "raw_outputs": null,
     "sampling": null,
     "prior_screening": null,
-    "note": "No original generation logs located. Null denotes unknown."
+    "note": "Unrecorded generation settings are null. The LC25000 text sources are listed separately.",
+    "lungcolon": {
+      "source": "BIOMEDCOOP_ATTR",
+      "authorship": "OpenAI Codex drafted the two colon lists and the Pulmonary_Architecture descriptions of benign lung tissue. The other descriptions come from the project dictionary.",
+      "selection": "The drafting process for these descriptions did not use dataset images or classification scores.",
+      "terminology": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC3418538/",
+        "https://histology.siu.edu/erg/GI183b.htm",
+        "https://histology.siu.edu/crr/rsguide.htm",
+        "https://histology.oit.duke.edu/NormalBody/Respiratory/Respiratory_wExamples.html"
+      ],
+      "independent_pathologist_review": false
+    }
   },
   "class_descriptions": {
     "upstream": "HealthX-Lab/BiomedCoOp",
@@ -21,7 +33,7 @@
   },
   "code_sha256": {
     "biomedcoop_capa.py": "d30858a6e5351c08bf892629fdeb34238c9e0415a2e645050aee10dfa2eae3e5",
-    "attr_prompt.py": "cde547dbf210432737bf651ced71b01e27dfda6d9d71149337c49fa99f55b84c",
+    "attr_prompt.py": "eeab4458422a84486f0973b457c63c8b3f470d4bd06027e04e628f8fd2cd63b6",
     "prompt_templates.py": "2f68f85e5fc969cba4816abefeb803fe4872bce494ed5ca2fcb1a4b730e9c5ac"
   },
   "archive": "output_manual_ablation/full_shot16_retrained_20260917",
@@ -64,5 +76,29 @@
         }
       }
     }
+  },
+  "lungcolon_text_encoding": {
+    "bank_sha256": "84413f294c12f71bdda39eef9553e97fdfa4c4a653f03889d15649d7912f66f1",
+    "n_candidates": 239,
+    "class_counts": {
+      "colon adenocarcinoma": 50,
+      "colon benign tissue": 50,
+      "lung adenocarcinoma": 44,
+      "lung benign tissue": 45,
+      "lung squamous cell carcinoma": 50
+    },
+    "text_encoder": "hf-hub:microsoft/BiomedCLIP-PubMedBERT_256-vit_base_patch16_224",
+    "token_shape": [
+      239,
+      256
+    ],
+    "distinct_token_sequences": 239,
+    "max_non_padding_tokens": 22,
+    "embedding_shape": [
+      239,
+      512
+    ],
+    "finite_nonzero": true,
+    "training_or_accuracy_evaluation": false
   }
 }
